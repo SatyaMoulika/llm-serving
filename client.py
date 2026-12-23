@@ -1,6 +1,11 @@
-import csv, json, os, sys, time
+import csv
+import json
+import os
+import sys
+import time
 from datetime import date
 from pathlib import Path
+
 import requests
 
 URL = os.environ["MODAL_URL"].rstrip("/")
