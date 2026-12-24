@@ -4,6 +4,7 @@ import modal
 MODEL_NAME = "Qwen/Qwen2.5-1.5B-Instruct"
 PORT = 8000 
 MINUTES = 60
+EXTRA_FLAGS = ["--max-num-seqs", "1", "--no-enable-prefix-caching"]
 
 image = (
     modal.Image.from_registry("nvidia/cuda:12.9.0-devel-ubuntu22.04", add_python="3.12")
@@ -36,6 +37,7 @@ class Server:
             "--host", "0.0.0.0", "--port", str(PORT),
             "--max-model-len", "4096",
             "--gpu-memory-utilization", "0.85",
+            *EXTRA_FLAGS
         ])
 
     @modal.exit()

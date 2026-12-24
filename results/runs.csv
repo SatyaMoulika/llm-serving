@@ -1,3 +1,5 @@
 date,week,model,gpu,change,run,start_state,ttft_s,output_tokens,tokens_per_s,notes
 2026-12-22,1,Qwen2.5-1.5B-Instruct,L4,baseline,1,warm,1.30,203,74.1,
 2026-12-22,1,Qwen2.5-1.5B-Instruct,L4,speculative-decoding,1,warm,1.13,143,74.4,originally labelled speculative-decoding but it was not enabled
+2026-12-23,1,Qwen2.5-1.5B-Instruct,L4,day2-smoke-test,1,cold,3.84,146,61.6,
+2026-12-23,1,Qwen2.5-1.5B-Instruct,L4,day2-smoke-test,2,warm,2.20,146,75.2,
